@@ -2,21 +2,29 @@ document.addEventListener('DOMContentLoaded', () => {
     const welcomeScreen = document.getElementById('welcome-screen');
     const recruitScreen = document.getElementById('recruit-screen');
     const revealScreen = document.getElementById('reveal-screen');
+    const celebrationScreen = document.getElementById('celebration-screen');
     const hakiOverlay = document.getElementById('haki-transition');
     
     const startBtn = document.getElementById('start-btn');
     const joinBtn = document.getElementById('join-btn');
+    const meetCrewBtn = document.getElementById('meet-crew-btn');
+    
     const userNameInput = document.getElementById('user-name');
     const displayName = document.getElementById('display-name');
 
-    // Start Button -> Name Entry
+    // Helper to switch screens
+    const switchScreen = (from, to) => {
+        from.classList.remove('active');
+        to.classList.add('active');
+    };
+
+    // Page 1 -> Page 2
     startBtn.addEventListener('click', () => {
-        welcomeScreen.classList.remove('active');
-        recruitScreen.classList.add('active');
+        switchScreen(welcomeScreen, recruitScreen);
         userNameInput.focus();
     });
 
-    // Join Button -> Haki Animation -> Reveal
+    // Page 2 -> Haki Transition -> Page 3
     joinBtn.addEventListener('click', () => {
         const name = userNameInput.value.trim();
         
@@ -38,15 +46,26 @@ document.addEventListener('DOMContentLoaded', () => {
             hakiOverlay.classList.remove('active');
             revealScreen.classList.add('active');
             
-            // Trigger a celebrate effect in console or just let CSS do the work
-            console.log(`%c WELCOME TO THE CREW, ${name}! `, 'background: #d32f2f; color: #fff; font-size: 20px; font-weight: bold;');
+            console.log(`%c THE REWARD IS REVEALED! `, 'background: #ffc107; color: #000; font-size: 20px; font-weight: bold;');
         }, 2200);
     });
 
-    // Allow Enter key to submit
+    // Page 3 -> Page 4
+    meetCrewBtn.addEventListener('click', () => {
+        switchScreen(revealScreen, celebrationScreen);
+        
+        // Final celebratory console log
+        const name = userNameInput.value.trim();
+        console.log(`%c WELCOME TO THE FAMILY, ${name}! `, 'background: #d32f2f; color: #fff; font-size: 20px; font-weight: bold;');
+    });
+
+    // Allow Enter key to submit on name entry
     userNameInput.addEventListener('keypress', (e) => {
         if (e.key === 'Enter') {
             joinBtn.click();
         }
     });
+
+    // Prevent screen hidden bugs by ensuring initial state
+    window.scrollTo(0, 0);
 });

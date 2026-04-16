@@ -14,7 +14,7 @@
         <!-- Background Layer -->
         <div class="background-overlay"></div>
         
-        <!-- Welcome Screen -->
+        <!-- Page 1: Welcome Screen -->
         <section id="welcome-screen" class="screen active">
             <div class="luffy-container">
                 <img src="luffy.png" alt="Monkey D. Luffy" class="luffy-img">
@@ -26,7 +26,7 @@
             </div>
         </section>
 
-        <!-- Recruitment Screen -->
+        <!-- Page 2: Recruitment Screen -->
         <section id="recruit-screen" class="screen">
             <div class="content-card glass">
                 <h2 class="form-title">WHAT'S YOUR NAME, NEW NAKAMA?</h2>
@@ -43,16 +43,26 @@
             <h2 class="haki-text">CONQUEROR'S HAKI!</h2>
         </div>
 
-        <!-- Reveal Screen -->
+        <!-- Page 3: Reveal Poster -->
         <section id="reveal-screen" class="screen">
-            <div class="crew-container">
-                <img src="crew.png" alt="Straw Hat Crew" class="crew-img">
-            </div>
             <div class="badge-container">
                 <div class="badge-card">
                     <img src="badge.png" alt="Pirate Badge" class="badge-img">
+                    <div class="avatar-container">
+                        <img src="new_member.png" alt="Your Pirate Avatar" class="new-member-img">
+                    </div>
                     <div id="display-name" class="name-on-badge"></div>
                 </div>
+            </div>
+            <div class="action-footer">
+                <button id="meet-crew-btn" class="btn-primary">MEET THE CREW</button>
+            </div>
+        </section>
+
+        <!-- Page 4: Celebration Screen -->
+        <section id="celebration-screen" class="screen">
+            <div class="crew-container">
+                <img src="crew.png" alt="Straw Hat Crew" class="crew-img">
             </div>
             <div class="final-messages">
                 <h1 id="welcome-msg" class="welcome-message">WELCOME TO THE STRAW HAT PIRATES!</h1>
