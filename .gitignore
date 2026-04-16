@@ -1,0 +1,7 @@
+# Local Git ignore for Straw Hat Pirate Gift Card project
+node_modules/
+.DS_Store
+Thumbs.db
+.gemini/
+*~
+*.log

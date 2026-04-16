@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Straw Hat Pirates | Official Recruitment</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@300;400;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Background Layer -->
+        <div class="background-overlay"></div>
+        
+        <!-- Welcome Screen -->
+        <section id="welcome-screen" class="screen active">
+            <div class="luffy-container">
+                <img src="luffy.png" alt="Monkey D. Luffy" class="luffy-img">
+            </div>
+            <div class="content-card glass">
+                <h1 class="title">HEYYY! YOU THERE!</h1>
+                <p class="subtitle">I'm gonna be the Pirate King! Do you have what it takes to join my crew?</p>
+                <button id="start-btn" class="btn-primary">I'M IN!</button>
+            </div>
+        </section>
+
+        <!-- Recruitment Screen -->
+        <section id="recruit-screen" class="screen">
+            <div class="content-card glass">
+                <h2 class="form-title">WHAT'S YOUR NAME, NEW NAKAMA?</h2>
+                <div class="input-group">
+                    <input type="text" id="user-name" placeholder="Enter your name..." autocomplete="off">
+                </div>
+                <button id="join-btn" class="btn-primary">JOIN THE CREW</button>
+            </div>
+        </section>
+
+        <!-- Haki Transition Overlay -->
+        <div id="haki-transition" class="haki-overlay">
+            <div class="lightning-container"></div>
+            <h2 class="haki-text">CONQUEROR'S HAKI!</h2>
+        </div>
+
+        <!-- Reveal Screen -->
+        <section id="reveal-screen" class="screen">
+            <div class="crew-container">
+                <img src="crew.png" alt="Straw Hat Crew" class="crew-img">
+            </div>
+            <div class="badge-container">
+                <div class="badge-card">
+                    <img src="badge.png" alt="Pirate Badge" class="badge-img">
+                    <div id="display-name" class="name-on-badge"></div>
+                </div>
+            </div>
+            <div class="final-messages">
+                <h1 id="welcome-msg" class="welcome-message">WELCOME TO THE STRAW HAT PIRATES!</h1>
+                <h2 class="loyalty-text">LOYALTY TILL DEATH</h2>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
